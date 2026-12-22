@@ -34,3 +34,6 @@ npm run build    # writes dist/
 #+end_src
 
 The page needs =script-src 'self' 'wasm-unsafe-eval'= if served with a CSP.
+
+* license
+Copyright (C) 2026 krazy warez. [[file:LICENSE][GPL-3.0-or-later]].
